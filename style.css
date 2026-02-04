@@ -1,0 +1,85 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }
+
+  body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+  }
+
+  .box {
+      text-align: center;
+  }
+
+  h1 {
+      margin-bottom: 25px;
+      font-size: 26px;
+  }
+
+  .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+  }
+
+
+  button {
+      padding: 12px 30px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+  }
+
+  .sim {
+      background: #4CAF50;
+      color: white;
+  }
+
+  .nao {
+      background: #f44336;
+      color: white;
+  }
+
+  .mensagem {
+      margin-top: 25px;
+      font-size: 20px;
+      color: #e91e63;
+      font-weight: bold;
+      transition: 0.3s;
+  }
+
+
+  #hearts-container {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+  }
+
+
+  .heart {
+      position: absolute;
+      bottom: -20px;
+      font-size: 24px;
+      animation: subir 3s linear forwards;
+  }
+
+
+  @keyframes subir {
+      0% {
+          transform: translateY(0) scale(1);
+          opacity: 1;
+      }
+
+      100% {
+          transform: translateY(-110vh) scale(1.5);
+          opacity: 0;
+      }
+  }
